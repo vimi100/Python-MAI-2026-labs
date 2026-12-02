@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mai-declaration-plugin"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["mai-lab-school>=1,<2"]
+
+[project.entry-points."lab_school.analyzers"]
+declaration = "declaration_plugin:DeclarationAnalyzer"
+
+[tool.setuptools.packages.find]
+where = ["src"]

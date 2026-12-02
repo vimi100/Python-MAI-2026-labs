@@ -1,0 +1,116 @@
+{
+  "first": "accepted",
+  "repeat": "duplicate",
+  "conflict": {
+    "code": "conflict",
+    "field": "submission_id",
+    "message": "Идентификатор занят другой версией"
+  },
+  "stored_count": 1,
+  "analyzers": [
+    "length",
+    "template",
+    "declaration"
+  ],
+  "reports": [
+    {
+      "report_id": "e4e052db-cfae-4e50-a5c4-382b463b0e45",
+      "submission_id": "sub-001",
+      "submission_hash": "7608f657e205978dccc55617a6dacfb06295412a294506646f7608e45e720ec0",
+      "analyzer_id": "length",
+      "analyzer_version": "1.0.0",
+      "config_hash": "6fda545545b6b5ffb8651eb604ead0cbd58d8b296690871b43e2834a26f8242d",
+      "findings": [
+        {
+          "kind": "rubric_feedback",
+          "score": null,
+          "evidence": [
+            {
+              "submission_id": "sub-001",
+              "field": "text",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ],
+          "explanation": "Непустых строк в text: 1. Это размер, а не оценка качества."
+        },
+        {
+          "kind": "rubric_feedback",
+          "score": null,
+          "evidence": [
+            {
+              "submission_id": "sub-001",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "submission_id": "sub-001",
+              "field": "code",
+              "start_line": 3,
+              "end_line": 3
+            },
+            {
+              "submission_id": "sub-001",
+              "field": "code",
+              "start_line": 4,
+              "end_line": 4
+            }
+          ],
+          "explanation": "Непустых строк в code: 3. Это размер, а не оценка качества."
+        }
+      ],
+      "created_at": "2026-10-18T10:55:40.313395+00:00",
+      "review_required": false
+    },
+    {
+      "report_id": "8b6079e5-8a94-4bc9-a065-a86a2be99405",
+      "submission_id": "sub-001",
+      "submission_hash": "7608f657e205978dccc55617a6dacfb06295412a294506646f7608e45e720ec0",
+      "analyzer_id": "template",
+      "analyzer_version": "1.0.0",
+      "config_hash": "6fda545545b6b5ffb8651eb604ead0cbd58d8b296690871b43e2834a26f8242d",
+      "findings": [
+        {
+          "kind": "similarity",
+          "score": null,
+          "evidence": [
+            {
+              "submission_id": "sub-001",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "submission_id": "sub-001",
+              "field": "code",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ],
+          "explanation": "Найдено строк разрешённого шаблона: 2. Совпадение разрешено заданием и не является выводом о нарушении. Ищутся отдельные точные непустые строки кода."
+        }
+      ],
+      "created_at": "2026-10-18T10:55:40.313554+00:00",
+      "review_required": false
+    },
+    {
+      "report_id": "2079609f-0b04-42c6-a164-31e3479ec5d2",
+      "submission_id": "sub-001",
+      "submission_hash": "7608f657e205978dccc55617a6dacfb06295412a294506646f7608e45e720ec0",
+      "analyzer_id": "declaration",
+      "analyzer_version": "1.0.0",
+      "config_hash": "6fda545545b6b5ffb8651eb604ead0cbd58d8b296690871b43e2834a26f8242d",
+      "findings": [
+        {
+          "kind": "rubric_feedback",
+          "score": null,
+          "evidence": [],
+          "explanation": "ИИ не заявлен; детали не требуются."
+        }
+      ],
+      "created_at": "2026-10-18T10:55:40.313661+00:00",
+      "review_required": false
+    }
+  ]
+}

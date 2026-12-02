@@ -1,0 +1,137 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "submissions_per_run": 12,
+  "reports_per_run": 24,
+  "runs": 30,
+  "pipeline_median_ms": 2.827194499957386,
+  "pipeline_min_ms": 2.41815399999723,
+  "pipeline_max_ms": 5.1462740000260965,
+  "identity_plain_median_ns": 31.648399999539834,
+  "identity_timed_median_ns": 576.67629999969,
+  "timing_overhead_ns": 545.0279000001501,
+  "timing_calls_per_round": 10000,
+  "timing_rounds": 7,
+  "pipeline_measurements": [
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 4.026691000035498
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.805265999995754
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.127547999952185
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.9689820000839973
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.315675000067131
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.034298999978091
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.6360790000126144
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.8796510000338458
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.5904760000230453
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.557510999963597
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.0338630000414923
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.4433720000160974
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.5599049999982526
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.41815399999723
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.5524779999841485
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.927023999973244
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.0328839999356205
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.290954000021884
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 5.1462740000260965
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.8121829999463444
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.701420999983384
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.775042000052963
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.603237000016634
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.5615240000433914
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 3.107790999933968
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.842205999968428
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.921915000001718
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.5133780000032857
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.8835719999733556
+    },
+    {
+      "function": "main.<locals>.pipeline",
+      "duration_ms": 2.665291999960573
+    }
+  ]
+}

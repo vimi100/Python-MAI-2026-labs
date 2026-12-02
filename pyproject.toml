@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mai-lab-school"
+version = "1.0.0"
+description = "ЛР 1: приём сдач и расширяемые анализаторы, Python Core"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+lab-school = "lab_school.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,6 @@
+Python 3.12.14; isolated venv without system-site-packages.
+Built two wheels via pip wheel --no-build-isolation --no-deps.
+Installed via pip install --no-index --find-links wheels mai-lab-school mai-declaration-plugin.
+CLI executed outside source tree (upload directory): exit 0.
+Accepted: 12; reports: 36; analyzers: length, template, declaration.
+Runtime dependencies: none.

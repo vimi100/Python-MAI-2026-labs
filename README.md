@@ -1,1 +1,146 @@
-# Python-MAI-2026-labs
+# Лабораторная работа 1: приём работ и расширяемые анализаторы
+
+**Траектория: Python Core.** Выполнены этапы А и Б, основной вариант и углубление Core: внешний анализатор через entry points, типизированный декоратор времени. Python 3.12+, стандартная библиотека во время работы и тестирования. Принятый код никогда не исполняется.
+
+## Быстрый запуск
+
+Распакуйте архив, откройте терминал в папке `lab1`.
+
+Linux / macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install .
+python -m pip install ./examples/declaration_plugin
+python -m unittest discover -s tests -v
+lab-school import data/submissions.jsonl
+```
+
+Windows PowerShell (активация окружения не требуется):
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install .
+.\.venv\Scripts\python.exe -m pip install ./examples/declaration_plugin
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m lab_school import data/submissions.jsonl
+```
+
+В поставке есть готовые универсальные wheels. Для установки без сети замените две команды установки на:
+
+```bash
+python -m pip install --no-index --find-links dist mai-lab-school mai-declaration-plugin
+```
+
+Ожидается **27 успешных тестов**, включая 2 интеграционных теста установленного плагина. Без установки плагина эти 2 теста явно пропускаются; остальные 25 выполняются. Для основной библиотеки внешних runtime-зависимостей нет. Для сборки из исходников нужны setuptools ≥ 68 и wheel; обычный pip получает их в build isolation, готовые wheels этого не требуют.
+
+## CLI и защита
+
+Успешный импорт:
+
+```bash
+python -m lab_school import data/submissions.jsonl
+```
+
+Результат: 12 `accepted`, пустые `duplicate` и `errors`, код выхода 0.
+
+Повтор, конфликт и ошибки формата в рамках одного процесса:
+
+```bash
+python -m lab_school import data/submissions.jsonl data/invalid_submissions.jsonl
+```
+
+Результат: 12 принятых сдач, `duplicate = ["sub-001"]`, 18 ошибок. Первая ошибка — `conflict` в строке 2 второго файла. Код выхода 1 ожидаем: хорошие строки обработаны. Пустая строка считается повреждённой JSON-записью и сохраняет свой физический номер в отчёте.
+
+```bash
+python -m lab_school analyze data/submissions.jsonl --assignments data/assignments.json
+python -m lab_school analyze data/submissions.jsonl --assignments data/assignments.json --analyzer template
+python -m lab_school analyze data/submissions.jsonl --assignments data/assignments.json --plugins
+python scripts/defense.py
+python scripts/benchmark.py
+```
+
+Обычный анализ выдаёт 24 отчёта; с установленным плагином и `--plugins` — 36. `--analyzer` можно повторять. `scripts/defense.py` в одном процессе показывает успешный приём, дубликат, конфликт, сохранение единственной исходной записи и подключение третьего анализатора. Для этой демонстрации заранее установите плагин.
+
+CLI пишет один JSON в stdout. Фатальные ошибки конфигурации/файла идут в stderr. Коды выхода: 0 — успех; 1 — ошибки отдельных записей/анализа; 2 — фатальная ошибка (включая аргументы CLI). Репозиторий живёт в одном процессе: два отдельных запуска CLI не разделяют состояние.
+
+## Устройство проекта
+
+| Модуль | Ответственность |
+|---|---|
+| `models.py` | frozen dataclass, строки и вложенные immutable-модели, tuple вместо list |
+| `parsing.py` | строгий JSON, схема сдачи и заданий, timestamp и AI-декларация |
+| `repository.py`, `intake.py` | Protocol хранилища, in-memory реализация, duplicate/conflict |
+| `sources.py`, `importing.py` | общий контракт источника, JSONL, память, построчный отчёт |
+| `contracts.py` | Analyzer, контекст, создание и проверка AnalysisReport |
+| `registry.py`, `analysis.py` | фабрики, entry points, независимый сервис анализа |
+| `analyzers.py` | LengthAnalyzer и TemplateAnalyzer |
+| `app.py` | явная сборка зависимостей, отдельный реестр на приложение |
+| `timing.py` | ParamSpec, TypeVar, wraps, измерение в finally |
+| `examples/declaration_plugin/` | внешний пакет DeclarationAnalyzer |
+| `tests/` | unit, контрактные и интеграционные проверки на unittest |
+| `scripts/`, `reports/` | защита, замеры, отчёт и реальные результаты проверок |
+
+Контекст содержит неизменяемое `Assignment` и при необходимости интерфейс чтения `SubmissionLookup`. Текущим двум анализаторам достаточно задания; доступ ко всему изменяемому словарю хранилища им не передаётся.
+
+## Контракт данных
+
+Обязательны все поля схемы 1: `schema_version`, `submission_id`, `student_id`, `assignment_id`, `submitted_at`, `text`, `code`, `template_id`, `ai_declaration`. Неизвестные поля запрещены. Идентификаторы — непустые строки, timestamp — ISO 8601 с зоной. `text` и `code` — строки, хотя бы одна непустая. `template_id` — непустая строка либо null.
+
+Декларация содержит строго `used: bool`, `tool: str | null`, `purpose: str | null`, `verified_by_student: bool`. При `used=true` инструмент и цель должны быть непустыми. `verified_by_student=false` допускается и не заменяется автоматически. Декларация — заявление, а не установленный факт происхождения кода.
+
+Публичный вход для Python: `IntakeService.accept(raw_dict)` или `accept_json(raw_string)`. Оба пути используют один parser. Сами dataclass-конструкторы предназначены для уже проверенных внутренних данных: аннотации и frozen не выполняют runtime-валидацию схемы.
+
+Хеш — SHA-256 UTF-8 канонического JSON всех полей сдачи, включая вложенную декларацию (`sort_keys`, компактные разделители, без NaN). Порядок ключей исходного JSON незначим; пробелы внутри текста/кода и исходная строка timestamp значимы. Разные строковые представления одного момента дают разные хеши — это явно выбранная политика версии 1.
+
+| Ошибка | Пользовательский смысл |
+|---|---|
+| `invalid_json` | Повреждённая/пустая JSON-строка, повтор ключа, NaN/Infinity |
+| `schema_error` | Тип, обязательное/неизвестное поле, timestamp, пустой контент, декларация |
+| `unsupported_version` | Версия схемы отличается от 1 |
+| `conflict` | Старый ID с другим содержимым, исходник не перезаписывается |
+| `analysis_failure` | Исключение анализатора или невалидный отчёт |
+| `application_error` | Фатальная проблема файла или конфигурации |
+
+У `SubmissionError` есть `issue` с `code`, `field`, `message`. В импорте дополнительно сохраняются `source` и `line`. Анализатор не может выдать отчёт с чужим хешем, пустой версией, другой конфигурацией или evidence за границами исходного текста.
+
+## Анализаторы и расширение
+
+LengthAnalyzer считает непустые строки отдельно в `text` и `code`, включая комментарии. TemplateAnalyzer сопоставляет отдельные точные непустые строки кода с разрешённым шаблоном из задания. Отступы и пробелы значимы; пустые строки не доказывают совпадения. `template_id` не предоставляет разрешение: источник разрешения — `Assignment`. Пояснение явно говорит о допустимости совпадения. Все оценки `score=null`; это наблюдения, а не проверка алгоритма или решение о нарушении.
+
+Для подключения своего класса достаточно методов/атрибутов контракта и фабрики:
+
+```python
+app.registry.register("custom", CustomAnalyzer)
+```
+
+Класс имеет `analyzer_id="custom"`, непустой `analyzer_version` и метод `analyze(submission, context) -> AnalysisReport`. Центральный сервис менять не требуется. Protocol описывает структуру для статической проверки; наследование задаёт номинальную связь и может переиспользовать реализацию. Совпадение имён методов само по себе не доказывает семантику: нужны контрактные тесты и проверка результата во время выполнения.
+
+Поставляемый внешний пакет регистрирует `declaration` в группе `lab_school.analyzers`. Его проверка дополнительно подтверждает полноту AI-декларации при `used=true`. Parser уже гарантирует это для принятых сдач. Плагин демонстрирует расширение системы и может быть установлен независимо. Plugin API v1 соответствует контрактам текущего пакета 1.x; зависимость плагина ограничена `<2`. Загрузчик проверяет имя, фабрику и версию анализатора; несовместимый будущий API потребует новой версии пакета. `--plugins` включается явно: Python импортирует доверенный установленный код расширения с правами приложения. Студенческие сдачи не импортируются.
+
+## Ресурсы
+
+```python
+with JSONLSource(path) as source:
+    result = import_source(source, app.intake)
+```
+
+Файл открывает и закрывает JSONLSource. `with` обязателен: выход из контекста закрывает файл после полного обхода, `break` или исключения. Сам `break` внутри ещё действующего `with` не закрывает файл — закрытие происходит при выходе из блока. Исключение чтения файла фатально, ошибка конкретной JSON-строки — нет. InMemorySource делает глубокие снимки при создании и выдаче, чтобы изменения словарей снаружи не меняли источник.
+
+## Результаты, история и источники
+
+Полный отчёт: `reports/lab1.md`. Вывод тестов: `reports/tests.txt`. Замеры: `reports/benchmark.json`. Примеры: `reports/import_valid.json`, `reports/import_conflict.json`, `reports/defense.json`. Проверка чистой установки: `reports/installation.txt`. Использование ИИ: `AI_USAGE.md`.
+
+В архив включён `history.bundle` с настоящими коммитами и тегами `lab-1-stage-a`, `lab-1`. Восстановить историю из распакованной папки:
+
+```bash
+git clone history.bundle ../lab1-history
+cd ../lab1-history
+git tag
+git log --oneline --decorate
+```
+
+Архив также содержит исходники и готовые wheels независимо от восстановления Git. Тег `lab-1` отмечает итоговую версию исходников; wheels и bundle добавлены к поставке как производные артефакты.
+
+Теоретическая основа — приложенная `Лекция.ipynb`; формат корпуса и учебные файлы `data/*` взяты из предоставленного примера `MAI_Magistracy_PythonLr-main.zip` и соответствуют данным лекции. Исходники реализации и тесты подготовлены для этого проекта; персональные данные автора примера не переносились. Содержимое учебного корпуса не является реальными работами студентов. Сдача проекта в удалённый репозиторий в эту поставку не входит.

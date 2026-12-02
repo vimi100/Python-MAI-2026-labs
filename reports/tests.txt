@@ -1,0 +1,32 @@
+test_duplicate_and_conflict_in_one_process (test_cli.CLITests.test_duplicate_and_conflict_in_one_process) ... ok
+test_full_analysis (test_cli.CLITests.test_full_analysis) ... ok
+test_missing_file_and_unknown_analyzer (test_cli.CLITests.test_missing_file_and_unknown_analyzer) ... ok
+test_valid_import (test_cli.CLITests.test_valid_import) ... ok
+test_analysis_failure_and_bad_result_do_not_overwrite (test_contracts.ContractTests.test_analysis_failure_and_bad_result_do_not_overwrite) ... ok
+test_context_hash_changes_with_assignment (test_contracts.ContractTests.test_context_hash_changes_with_assignment) ... ok
+test_file_closed_on_completion_break_and_error (test_contracts.ContractTests.test_file_closed_on_completion_break_and_error) ... ok
+test_invalid_report_contract (test_contracts.ContractTests.test_invalid_report_contract) ... ok
+test_jsonl_errors_continue_and_keep_line_numbers (test_contracts.ContractTests.test_jsonl_errors_continue_and_keep_line_numbers) ... ok
+test_memory_source_isolates_changes (test_contracts.ContractTests.test_memory_source_isolates_changes) ... ok
+test_no_template_and_empty_code (test_contracts.ContractTests.test_no_template_and_empty_code) ... ok
+test_original_line_numbers_and_exact_match (test_contracts.ContractTests.test_original_line_numbers_and_exact_match) ... ok
+test_plugin_discovery_collision_and_import_failure (test_contracts.ContractTests.test_plugin_discovery_collision_and_import_failure) ... ok
+test_registry_errors (test_contracts.ContractTests.test_registry_errors) ... ok
+test_shared_analyzer_contract (test_contracts.ContractTests.test_shared_analyzer_contract) ... ok
+test_shared_source_contract (test_contracts.ContractTests.test_shared_source_contract) ... ok
+test_third_analyzer_without_service_changes (test_contracts.ContractTests.test_third_analyzer_without_service_changes) ... ok
+test_typed_timing_metadata_and_exception (test_contracts.ContractTests.test_typed_timing_metadata_and_exception) ... ok
+test_declaration_checker_detects_incomplete_domain_fixture (test_installed_plugin.InstalledPluginTests.test_declaration_checker_detects_incomplete_domain_fixture) ... ok
+test_real_entry_point_and_shared_report_contract (test_installed_plugin.InstalledPluginTests.test_real_entry_point_and_shared_report_contract) ... ok
+test_accept_duplicate_conflict_immutable (test_intake.IntakeTests.test_accept_duplicate_conflict_immutable) ... ok
+test_ai_validation (test_intake.IntakeTests.test_ai_validation) ... ok
+test_empty_content (test_intake.IntakeTests.test_empty_content) ... ok
+test_new_id_is_new_version (test_intake.IntakeTests.test_new_id_is_new_version) ... ok
+test_parser_does_not_modify_input (test_intake.IntakeTests.test_parser_does_not_modify_input) ... ok
+test_schema_errors (test_intake.IntakeTests.test_schema_errors) ... ok
+test_strict_json (test_intake.IntakeTests.test_strict_json) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.021s
+
+OK
