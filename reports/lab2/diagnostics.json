@@ -1,0 +1,693 @@
+{
+  "renaming": {
+    "token": {
+      "report_version": "similarity-report-1",
+      "method": "token",
+      "analyzer_version": "token-jaccard-1",
+      "config_hash": "b2b0be9a2697625ca88419753c3b5fc340eb17ad19dcc925004757c09a8eb59c",
+      "assignment_id": "lab2-squares",
+      "left_id": "eval-a-base",
+      "right_id": "eval-a-rename",
+      "left_hash": "90463d24e3e3a3b1649f2a4bd08f5c2ff511b60d57d3514e0746544c521d06c0",
+      "right_hash": "276fb6205f3faa3468a3a03c4e58e3954743e0c1a9f061fc8da86937a827f76d",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "eval-a-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "eval-a-rename",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "ok",
+      "score": 0.0684931506849315,
+      "threshold": 0.16923076923076924,
+      "review_required": false,
+      "evidence": [
+        {
+          "left": {
+            "submission_id": "eval-a-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "eval-a-rename",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-a-base",
+            "field": "code",
+            "start_line": 7,
+            "end_line": 8
+          },
+          "right": {
+            "submission_id": "eval-a-rename",
+            "field": "code",
+            "start_line": 7,
+            "end_line": 8
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-a-base",
+            "field": "code",
+            "start_line": 8,
+            "end_line": 8
+          },
+          "right": {
+            "submission_id": "eval-a-rename",
+            "field": "code",
+            "start_line": 8,
+            "end_line": 8
+          }
+        }
+      ],
+      "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+      "left_issue": null,
+      "right_issue": null
+    },
+    "ast": {
+      "report_version": "similarity-report-1",
+      "method": "ast",
+      "analyzer_version": "ast-statements-1",
+      "config_hash": "e5276b22214ba7035d015e8d95af15026d904bf4c5cc1b8c1d4bd426f727c500",
+      "assignment_id": "lab2-squares",
+      "left_id": "eval-a-base",
+      "right_id": "eval-a-rename",
+      "left_hash": "90463d24e3e3a3b1649f2a4bd08f5c2ff511b60d57d3514e0746544c521d06c0",
+      "right_hash": "276fb6205f3faa3468a3a03c4e58e3954743e0c1a9f061fc8da86937a827f76d",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "eval-a-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "eval-a-rename",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "ok",
+      "score": 1.0,
+      "threshold": 1.0,
+      "review_required": true,
+      "evidence": [
+        {
+          "left": {
+            "submission_id": "eval-a-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 13
+          },
+          "right": {
+            "submission_id": "eval-a-rename",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 13
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-a-base",
+            "field": "code",
+            "start_line": 6,
+            "end_line": 6
+          },
+          "right": {
+            "submission_id": "eval-a-rename",
+            "field": "code",
+            "start_line": 6,
+            "end_line": 6
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-a-base",
+            "field": "code",
+            "start_line": 7,
+            "end_line": 7
+          },
+          "right": {
+            "submission_id": "eval-a-rename",
+            "field": "code",
+            "start_line": 7,
+            "end_line": 7
+          }
+        }
+      ],
+      "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+      "left_issue": null,
+      "right_issue": null
+    }
+  },
+  "independent_same_idiom": {
+    "token": {
+      "report_version": "similarity-report-1",
+      "method": "token",
+      "analyzer_version": "token-jaccard-1",
+      "config_hash": "b2b0be9a2697625ca88419753c3b5fc340eb17ad19dcc925004757c09a8eb59c",
+      "assignment_id": "lab2-squares",
+      "left_id": "eval-c-base",
+      "right_id": "eval-d-base",
+      "left_hash": "b3bbc33bfdd4e8178e5b050dc01957530383884b6141cbd64af6e5354612b2da",
+      "right_hash": "51e05d03f9fdd22bca62c88f0ce374174b10c249ed03e31511b9f1c81ba09161",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "eval-c-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "eval-d-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "ok",
+      "score": 1.0,
+      "threshold": 0.16923076923076924,
+      "review_required": true,
+      "evidence": [
+        {
+          "left": {
+            "submission_id": "eval-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "eval-d-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "eval-d-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "eval-d-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        }
+      ],
+      "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+      "left_issue": null,
+      "right_issue": null
+    },
+    "ast": {
+      "report_version": "similarity-report-1",
+      "method": "ast",
+      "analyzer_version": "ast-statements-1",
+      "config_hash": "e5276b22214ba7035d015e8d95af15026d904bf4c5cc1b8c1d4bd426f727c500",
+      "assignment_id": "lab2-squares",
+      "left_id": "eval-c-base",
+      "right_id": "eval-d-base",
+      "left_hash": "b3bbc33bfdd4e8178e5b050dc01957530383884b6141cbd64af6e5354612b2da",
+      "right_hash": "51e05d03f9fdd22bca62c88f0ce374174b10c249ed03e31511b9f1c81ba09161",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "eval-c-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "eval-d-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "ok",
+      "score": 1.0,
+      "threshold": 1.0,
+      "review_required": true,
+      "evidence": [
+        {
+          "left": {
+            "submission_id": "eval-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 6
+          },
+          "right": {
+            "submission_id": "eval-d-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 6
+          }
+        },
+        {
+          "left": {
+            "submission_id": "eval-c-base",
+            "field": "code",
+            "start_line": 6,
+            "end_line": 6
+          },
+          "right": {
+            "submission_id": "eval-d-base",
+            "field": "code",
+            "start_line": 6,
+            "end_line": 6
+          }
+        }
+      ],
+      "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+      "left_issue": null,
+      "right_issue": null
+    }
+  },
+  "syntax_refusal": {
+    "token": {
+      "report_version": "similarity-report-1",
+      "method": "token",
+      "analyzer_version": "token-jaccard-1",
+      "config_hash": "b2b0be9a2697625ca88419753c3b5fc340eb17ad19dcc925004757c09a8eb59c",
+      "assignment_id": "lab2-squares",
+      "left_id": "eval-b-base",
+      "right_id": "eval-b-syntax",
+      "left_hash": "b80360c31f2517391253c062a1c232c32afcf21a9490a15648b182e2a1eccf8e",
+      "right_hash": "35a83e910bca41b90f9f25b642bddd6df94884d681db0e6621b7505a4d82e982",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "eval-b-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "eval-b-syntax",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "method_error",
+      "score": null,
+      "threshold": 0.16923076923076924,
+      "review_required": false,
+      "evidence": [],
+      "explanation": "Метод отказался сравнивать код; причины указаны отдельно для каждой сдачи.",
+      "left_issue": null,
+      "right_issue": "SyntaxError, строка 5: expected ':'"
+    },
+    "ast": {
+      "report_version": "similarity-report-1",
+      "method": "ast",
+      "analyzer_version": "ast-statements-1",
+      "config_hash": "e5276b22214ba7035d015e8d95af15026d904bf4c5cc1b8c1d4bd426f727c500",
+      "assignment_id": "lab2-squares",
+      "left_id": "eval-b-base",
+      "right_id": "eval-b-syntax",
+      "left_hash": "b80360c31f2517391253c062a1c232c32afcf21a9490a15648b182e2a1eccf8e",
+      "right_hash": "35a83e910bca41b90f9f25b642bddd6df94884d681db0e6621b7505a4d82e982",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "eval-b-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "eval-b-syntax",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "method_error",
+      "score": null,
+      "threshold": 1.0,
+      "review_required": false,
+      "evidence": [],
+      "explanation": "Метод отказался сравнивать код; причины указаны отдельно для каждой сдачи.",
+      "left_issue": null,
+      "right_issue": "SyntaxError, строка 5: expected ':'"
+    }
+  },
+  "unsupported_scope": {
+    "token": {
+      "report_version": "similarity-report-1",
+      "method": "token",
+      "analyzer_version": "token-jaccard-1",
+      "config_hash": "b2b0be9a2697625ca88419753c3b5fc340eb17ad19dcc925004757c09a8eb59c",
+      "assignment_id": "lab2-squares",
+      "left_id": "tune-c-base",
+      "right_id": "tune-c-exact",
+      "left_hash": "39008a9c7d0764c189c54b8243e07ab3c5dda1bcb9306ba64ca77a22d6d3bcb7",
+      "right_hash": "02a0ed169e535e59c56e9aff68cb4ac38ece9c2c590bfc638d8493b1f28f636e",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "tune-c-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "tune-c-exact",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "ok",
+      "score": 1.0,
+      "threshold": 0.16923076923076924,
+      "review_required": true,
+      "evidence": [
+        {
+          "left": {
+            "submission_id": "tune-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "tune-c-exact",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        },
+        {
+          "left": {
+            "submission_id": "tune-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "tune-c-exact",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        },
+        {
+          "left": {
+            "submission_id": "tune-c-base",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          },
+          "right": {
+            "submission_id": "tune-c-exact",
+            "field": "code",
+            "start_line": 5,
+            "end_line": 5
+          }
+        }
+      ],
+      "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+      "left_issue": null,
+      "right_issue": null
+    },
+    "ast": {
+      "report_version": "similarity-report-1",
+      "method": "ast",
+      "analyzer_version": "ast-statements-1",
+      "config_hash": "e5276b22214ba7035d015e8d95af15026d904bf4c5cc1b8c1d4bd426f727c500",
+      "assignment_id": "lab2-squares",
+      "left_id": "tune-c-base",
+      "right_id": "tune-c-exact",
+      "left_hash": "39008a9c7d0764c189c54b8243e07ab3c5dda1bcb9306ba64ca77a22d6d3bcb7",
+      "right_hash": "02a0ed169e535e59c56e9aff68cb4ac38ece9c2c590bfc638d8493b1f28f636e",
+      "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+      "left_template": [
+        {
+          "submission_id": "tune-c-base",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "right_template": [
+        {
+          "submission_id": "tune-c-exact",
+          "field": "code",
+          "start_line": 1,
+          "end_line": 4
+        }
+      ],
+      "status": "method_error",
+      "score": null,
+      "threshold": 1.0,
+      "review_required": false,
+      "evidence": [],
+      "explanation": "Метод отказался сравнивать код; причины указаны отдельно для каждой сдачи.",
+      "left_issue": "UnsupportedAST: Область видимости или связывание вне поддерживаемого AST-поднабора",
+      "right_issue": "UnsupportedAST: Область видимости или связывание вне поддерживаемого AST-поднабора"
+    }
+  },
+  "allowed_template": {
+    "token": {
+      "without_new_template": {
+        "report_version": "similarity-report-1",
+        "method": "token",
+        "analyzer_version": "token-jaccard-1",
+        "config_hash": "fe872cfbbc927dbfb95d7a0e92daa1f54d7961f9b7a89a63cef226d1b856314e",
+        "assignment_id": "lab2-squares",
+        "left_id": "eval-short1-base",
+        "right_id": "eval-short2-base",
+        "left_hash": "45999b47fef46849efef361201a616e5e8b19b08ef6135171d7c0d4cbafac5b9",
+        "right_hash": "1b3e17a23049269fa0476e456284a9d9529163d931c113da7badc9a6e35a019f",
+        "template_hash": "8739b44ba273d35702d4b297c71136043b33a405b17d96baf73ab31e1f8e81d5",
+        "left_template": [],
+        "right_template": [],
+        "status": "ok",
+        "score": 0.7142857142857143,
+        "threshold": 0.16923076923076924,
+        "review_required": true,
+        "evidence": [
+          {
+            "left": {
+              "submission_id": "eval-short1-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "right": {
+              "submission_id": "eval-short2-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            }
+          },
+          {
+            "left": {
+              "submission_id": "eval-short1-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "right": {
+              "submission_id": "eval-short2-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            }
+          },
+          {
+            "left": {
+              "submission_id": "eval-short1-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 4
+            },
+            "right": {
+              "submission_id": "eval-short2-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 4
+            }
+          }
+        ],
+        "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+        "left_issue": null,
+        "right_issue": null
+      },
+      "with_new_template": {
+        "report_version": "similarity-report-1",
+        "method": "token",
+        "analyzer_version": "token-jaccard-1",
+        "config_hash": "b2b0be9a2697625ca88419753c3b5fc340eb17ad19dcc925004757c09a8eb59c",
+        "assignment_id": "lab2-squares",
+        "left_id": "eval-short1-base",
+        "right_id": "eval-short2-base",
+        "left_hash": "45999b47fef46849efef361201a616e5e8b19b08ef6135171d7c0d4cbafac5b9",
+        "right_hash": "1b3e17a23049269fa0476e456284a9d9529163d931c113da7badc9a6e35a019f",
+        "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+        "left_template": [
+          {
+            "submission_id": "eval-short1-base",
+            "field": "code",
+            "start_line": 1,
+            "end_line": 4
+          }
+        ],
+        "right_template": [
+          {
+            "submission_id": "eval-short2-base",
+            "field": "code",
+            "start_line": 1,
+            "end_line": 4
+          }
+        ],
+        "status": "insufficient_data",
+        "score": null,
+        "threshold": 0.16923076923076924,
+        "review_required": false,
+        "evidence": [],
+        "explanation": "После исключения разрешённого шаблона не осталось признаков ни у одной стороны.",
+        "left_issue": null,
+        "right_issue": null
+      }
+    },
+    "ast": {
+      "without_new_template": {
+        "report_version": "similarity-report-1",
+        "method": "ast",
+        "analyzer_version": "ast-statements-1",
+        "config_hash": "e98f214285dce6f5d4ce3393b0ad4bc8d3a722571a691bfa87eb64848a2433e1",
+        "assignment_id": "lab2-squares",
+        "left_id": "eval-short1-base",
+        "right_id": "eval-short2-base",
+        "left_hash": "45999b47fef46849efef361201a616e5e8b19b08ef6135171d7c0d4cbafac5b9",
+        "right_hash": "1b3e17a23049269fa0476e456284a9d9529163d931c113da7badc9a6e35a019f",
+        "template_hash": "8739b44ba273d35702d4b297c71136043b33a405b17d96baf73ab31e1f8e81d5",
+        "left_template": [],
+        "right_template": [],
+        "status": "ok",
+        "score": 0.5,
+        "threshold": 1.0,
+        "review_required": false,
+        "evidence": [
+          {
+            "left": {
+              "submission_id": "eval-short1-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "right": {
+              "submission_id": "eval-short2-base",
+              "field": "code",
+              "start_line": 1,
+              "end_line": 1
+            }
+          },
+          {
+            "left": {
+              "submission_id": "eval-short1-base",
+              "field": "code",
+              "start_line": 4,
+              "end_line": 4
+            },
+            "right": {
+              "submission_id": "eval-short2-base",
+              "field": "code",
+              "start_line": 4,
+              "end_line": 4
+            }
+          }
+        ],
+        "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+        "left_issue": null,
+        "right_issue": null
+      },
+      "with_new_template": {
+        "report_version": "similarity-report-1",
+        "method": "ast",
+        "analyzer_version": "ast-statements-1",
+        "config_hash": "e5276b22214ba7035d015e8d95af15026d904bf4c5cc1b8c1d4bd426f727c500",
+        "assignment_id": "lab2-squares",
+        "left_id": "eval-short1-base",
+        "right_id": "eval-short2-base",
+        "left_hash": "45999b47fef46849efef361201a616e5e8b19b08ef6135171d7c0d4cbafac5b9",
+        "right_hash": "1b3e17a23049269fa0476e456284a9d9529163d931c113da7badc9a6e35a019f",
+        "template_hash": "6283ddaf65a447c476de6d45b697c0af942e26ff511109c6b5b8f1c394ee0f28",
+        "left_template": [
+          {
+            "submission_id": "eval-short1-base",
+            "field": "code",
+            "start_line": 1,
+            "end_line": 4
+          }
+        ],
+        "right_template": [
+          {
+            "submission_id": "eval-short2-base",
+            "field": "code",
+            "start_line": 1,
+            "end_line": 4
+          }
+        ],
+        "status": "ok",
+        "score": 0.0,
+        "threshold": 1.0,
+        "review_required": false,
+        "evidence": [],
+        "explanation": "Доля общих признаков после исключения разрешённого шаблона. Сходство не доказывает нарушение.",
+        "left_issue": null,
+        "right_issue": null
+      }
+    }
+  }
+}

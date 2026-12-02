@@ -10,10 +10,11 @@ from .errors import AnalysisFailure, ConfigurationError, SubmissionError
 from .importing import ImportSummary, import_source
 from .parsing import decode_json, parse_assignments
 from .sources import JSONLSource
+from .similarity.cli import add_compare_command, run_compare
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="ЛР 1 — приём и анализ сдач")
+    parser = argparse.ArgumentParser(description="ЛР 1–2 — приём и анализ сдач")
     commands = parser.add_subparsers(dest="command", required=True)
     imp = commands.add_parser("import", help="Импорт JSONL в общий in-memory репозиторий")
     imp.add_argument("paths", nargs="+", type=Path)
@@ -22,8 +23,11 @@ def main(argv: list[str] | None = None) -> int:
     ana.add_argument("--assignments", required=True, type=Path)
     ana.add_argument("--analyzer", action="append", help="Можно указать несколько раз")
     ana.add_argument("--plugins", action="store_true", help="Подключить установленные доверенные entry points")
+    add_compare_command(commands)
     args = parser.parse_args(argv)
     try:
+        if args.command == "compare":
+            return run_compare(args)
         app = build_application(plugins=getattr(args, "plugins", False))
         assignments = {}
         names: list[str] = []

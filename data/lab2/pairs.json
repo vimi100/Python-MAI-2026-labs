@@ -1,0 +1,2452 @@
+[
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-a-exact",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-a-format",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-a-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-b-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-b-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-b-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-base",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-a-format",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-a-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-b-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-b-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-b-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-exact",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-a-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-b-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-b-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-b-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-format",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-b-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-b-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-b-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-a-rename",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-b-exact",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-b-format",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-base",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-b-format",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-exact",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-b-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-format",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-c-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-b-rename",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-c-exact",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-base",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-exact",
+    "right_id": "tune-c-format",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-exact",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-exact",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-exact",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-exact",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-exact",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-format",
+    "right_id": "tune-c-rename",
+    "split": "tune",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-format",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-format",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-format",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-format",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-rename",
+    "right_id": "tune-short1-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-rename",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-rename",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-c-rename",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-a-exact",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-a-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-a-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-b-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-b-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-b-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-a-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-a-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-b-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-b-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-b-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-exact",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-a-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-b-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-b-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-b-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-format",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-b-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-b-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-b-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-rename",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-b-exact",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-b-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-b-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-exact",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-b-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-format",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-c-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-b-rename",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-c-exact",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-c-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-exact",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-c-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-format",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-d-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-c-rename",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-d-exact",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-d-format",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-exact",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-d-rename",
+    "split": "eval",
+    "derivation_relation": true,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-format",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-rename",
+    "right_id": "eval-short1-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-rename",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-rename",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-rename",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-rename",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-d-rename",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "tune-short1-base",
+    "right_id": "tune-short2-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "tune-short1-base",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "tune-short1-base",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "tune-short2-base",
+    "right_id": "tune-short3-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "tune-short2-base",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "tune-short3-base",
+    "right_id": "tune-short4-base",
+    "split": "tune",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short1-base",
+    "right_id": "eval-short2-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short1-base",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short1-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short1-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short1-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short2-base",
+    "right_id": "eval-short3-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short2-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short2-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short2-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short3-base",
+    "right_id": "eval-short4-base",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": true
+  },
+  {
+    "left_id": "eval-short3-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short3-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short4-base",
+    "right_id": "eval-a-revision",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-short4-base",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  },
+  {
+    "left_id": "eval-a-revision",
+    "right_id": "eval-b-syntax",
+    "split": "eval",
+    "derivation_relation": false,
+    "template_only": false
+  }
+]

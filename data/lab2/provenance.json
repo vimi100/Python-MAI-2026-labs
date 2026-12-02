@@ -1,0 +1,502 @@
+[
+  {
+    "submission_id": "sub-001",
+    "student_id": "student-001",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:1",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-002",
+    "student_id": "student-002",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:2",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-003",
+    "student_id": "student-003",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:3",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-004",
+    "student_id": "student-004",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:4",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-005",
+    "student_id": "student-005",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:5",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-006",
+    "student_id": "student-006",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:6",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-007",
+    "student_id": "student-007",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:7",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-008",
+    "student_id": "student-008",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:8",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-009",
+    "student_id": "student-009",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:9",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-010",
+    "student_id": "student-010",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:10",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-011",
+    "student_id": "student-011",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:11",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "sub-012",
+    "student_id": "student-001",
+    "assignment_id": "assignment-01",
+    "family_id": "lab1-public-unlabelled",
+    "split": "public_demo",
+    "source": "data/submissions.jsonl:12",
+    "parent_id": null,
+    "transformation": "public-example; individual derivations not assumed"
+  },
+  {
+    "submission_id": "tune-a-base",
+    "student_id": "student-tune-a-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-a",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "tune-a-exact",
+    "student_id": "student-tune-a-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-a",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-a-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "tune-a-format",
+    "student_id": "student-tune-a-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-a",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-a-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "tune-a-rename",
+    "student_id": "student-tune-a-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-a",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-a-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "tune-b-base",
+    "student_id": "student-tune-b-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-b",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "tune-b-exact",
+    "student_id": "student-tune-b-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-b",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-b-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "tune-b-format",
+    "student_id": "student-tune-b-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-b",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-b-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "tune-b-rename",
+    "student_id": "student-tune-b-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-b",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-b-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "tune-c-base",
+    "student_id": "student-tune-c-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-c",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "tune-c-exact",
+    "student_id": "student-tune-c-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-c",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-c-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "tune-c-format",
+    "student_id": "student-tune-c-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-c",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-c-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "tune-c-rename",
+    "student_id": "student-tune-c-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-c",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "tune-c-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "eval-a-base",
+    "student_id": "student-eval-a-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-a",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-a-exact",
+    "student_id": "student-eval-a-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-a",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-a-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "eval-a-format",
+    "student_id": "student-eval-a-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-a",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-a-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "eval-a-rename",
+    "student_id": "student-eval-a-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-a",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-a-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "eval-b-base",
+    "student_id": "student-eval-b-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-b",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-b-exact",
+    "student_id": "student-eval-b-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-b",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-b-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "eval-b-format",
+    "student_id": "student-eval-b-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-b",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-b-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "eval-b-rename",
+    "student_id": "student-eval-b-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-b",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-b-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "eval-c-base",
+    "student_id": "student-eval-c-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-c",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-c-exact",
+    "student_id": "student-eval-c-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-c",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-c-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "eval-c-format",
+    "student_id": "student-eval-c-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-c",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-c-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "eval-c-rename",
+    "student_id": "student-eval-c-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-c",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-c-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "eval-d-base",
+    "student_id": "student-eval-d-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-d",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-d-exact",
+    "student_id": "student-eval-d-exact",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-d",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-d-base",
+    "transformation": "exact"
+  },
+  {
+    "submission_id": "eval-d-format",
+    "student_id": "student-eval-d-format",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-d",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-d-base",
+    "transformation": "format"
+  },
+  {
+    "submission_id": "eval-d-rename",
+    "student_id": "student-eval-d-rename",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-d",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-d-base",
+    "transformation": "rename"
+  },
+  {
+    "submission_id": "tune-short1-base",
+    "student_id": "student-tune-short1-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-short1",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "tune-short2-base",
+    "student_id": "student-tune-short2-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-short2",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "tune-short3-base",
+    "student_id": "student-tune-short3-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-short3",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "tune-short4-base",
+    "student_id": "student-tune-short4-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "tune-short4",
+    "split": "tune",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-short1-base",
+    "student_id": "student-eval-short1-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-short1",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-short2-base",
+    "student_id": "student-eval-short2-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-short2",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-short3-base",
+    "student_id": "student-eval-short3-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-short3",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-short4-base",
+    "student_id": "student-eval-short4-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-short4",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": null,
+    "transformation": "base"
+  },
+  {
+    "submission_id": "eval-a-revision",
+    "student_id": "student-eval-a-base",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-a",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-a-base",
+    "transformation": "revision"
+  },
+  {
+    "submission_id": "eval-b-syntax",
+    "student_id": "student-eval-b-syntax",
+    "assignment_id": "lab2-squares",
+    "family_id": "eval-b",
+    "split": "eval",
+    "source": "scripts/generate_lab2_corpus.py",
+    "parent_id": "eval-b-base",
+    "transformation": "syntax"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "report_version": "similarity-report-1",
+  "python": "3.12.16",
+  "inputs_sha256": {
+    "submissions.jsonl": "ffd5fe9c4872c158bdac822794fce26de4cb28678925db8a42c7e13c67d5dbb3",
+    "assignments.json": "65290fe58203100ffb05b9a8c152158b9f9c7a36822ab900be31a713754efd1a",
+    "provenance.json": "0979d26a927e73715c6071e6c2e4a094aa0cbbb35461ff77a9e90d050678f82f",
+    "pairs.json": "de4d8867531e6c1daf2abc6031e07981e59f41c0fc0d621baaaf730962a753f1",
+    "assignments_without_lab2_template.json": "ed73833f4923af94d2288899a0c477c3e14721d1b8c2a24bb4984c3734fe1019"
+  },
+  "corpus_size": 50,
+  "submissions_by_split": {
+    "public_demo": 12,
+    "tune": 16,
+    "eval": 22
+  },
+  "families_by_split": {
+    "public_demo": 1,
+    "tune": 7,
+    "eval": 8
+  },
+  "pairs_by_split": {
+    "tune": 120,
+    "eval": 230
+  },
+  "positive_by_split": {
+    "tune": 18,
+    "eval": 31
+  },
+  "template_only_pairs": {
+    "tune": 6,
+    "eval": 6
+  },
+  "threshold_policy": "max F1 on determinate tune pairs, ties choose higher score; >= threshold",
+  "abstention_policy": "exclude None from confusion matrix; report coverage and operational recall",
+  "methods": {
+    "token": {
+      "analyzer_version": "token-jaccard-1",
+      "threshold": 0.16923076923076924,
+      "tune": {
+        "total": 120,
+        "tp": 15,
+        "fp": 0,
+        "tn": 96,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "undefined_count": 6,
+        "undefined_positive": 0,
+        "undefined_rate": 0.05,
+        "operational_recall": 0.8333333333333334
+      },
+      "eval": {
+        "total": 230,
+        "tp": 23,
+        "fp": 16,
+        "tn": 160,
+        "fn": 4,
+        "precision": 0.5897435897435898,
+        "recall": 0.8518518518518519,
+        "f1": 0.696969696969697,
+        "undefined_count": 27,
+        "undefined_positive": 4,
+        "undefined_rate": 0.11739130434782609,
+        "operational_recall": 0.7419354838709677
+      }
+    },
+    "ast": {
+      "analyzer_version": "ast-statements-1",
+      "threshold": 1.0,
+      "tune": {
+        "total": 120,
+        "tp": 12,
+        "fp": 0,
+        "tn": 54,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "undefined_count": 54,
+        "undefined_positive": 6,
+        "undefined_rate": 0.45,
+        "operational_recall": 0.6666666666666666
+      },
+      "eval": {
+        "total": 230,
+        "tp": 27,
+        "fp": 16,
+        "tn": 166,
+        "fn": 0,
+        "precision": 0.627906976744186,
+        "recall": 1.0,
+        "f1": 0.7714285714285715,
+        "undefined_count": 21,
+        "undefined_positive": 4,
+        "undefined_rate": 0.09130434782608696,
+        "operational_recall": 0.8709677419354839
+      }
+    }
+  }
+}

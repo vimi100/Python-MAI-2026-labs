@@ -1,0 +1,34 @@
+         2716200 function calls (2427200 primitive calls) in 0.867 seconds
+
+   Ordered by: cumulative time
+   List reduced from 113 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    0.901    0.901 pipeline.py:58(load_index)
+     1001    0.004    0.000    0.900    0.001 pipeline.py:29(iter_features)
+     1000    0.005    0.000    0.813    0.001 pipeline.py:20(make_index_entry)
+     1000    0.003    0.000    0.804    0.001 features.py:198(extract_features)
+     1000    0.036    0.000    0.598    0.001 features.py:169(_ast_features)
+     6000    0.004    0.000    0.308    0.000 ast.py:115(dump)
+173000/6000    0.201    0.000    0.304    0.000 ast.py:127(_format)
+125002/38002    0.025    0.000    0.217    0.000 {method 'join' of 'str' objects}
+40000/18000    0.010    0.000    0.208    0.000 ast.py:172(<genexpr>)
+    76000    0.034    0.000    0.182    0.000 ast.py:369(walk)
+     1000    0.052    0.000    0.154    0.000 features.py:114(_token_features)
+    72000    0.021    0.000    0.138    0.000 {method 'extend' of 'collections.deque' objects}
+   140000    0.057    0.000    0.117    0.000 ast.py:269(iter_child_nodes)
+     1000    0.022    0.000    0.115    0.000 features.py:140(_normalize_function)
+   681005    0.066    0.000    0.066    0.000 {built-in method builtins.isinstance}
+    50000    0.030    0.000    0.054    0.000 tokenize.py:577(_generate_tokens_from_c_tokenizer)
+   198000    0.030    0.000    0.042    0.000 ast.py:257(iter_fields)
+     1000    0.001    0.000    0.040    0.000 features.py:103(parse_code)
+     1000    0.000    0.000    0.039    0.000 ast.py:34(parse)
+     1000    0.039    0.000    0.039    0.000 {built-in method builtins.compile}
+     1000    0.001    0.000    0.036    0.000 hashing.py:14(submission_hash)
+   341000    0.031    0.000    0.031    0.000 {built-in method builtins.getattr}
+    49000    0.014    0.000    0.025    0.000 __init__.py:447(_make)
+     1001    0.004    0.000    0.025    0.000 sources.py:54(__iter__)
+     1000    0.007    0.000    0.022    0.000 parsing.py:69(parse_submission)
+     1000    0.001    0.000    0.019    0.000 parsing.py:23(decode_json)
+    39000    0.012    0.000    0.019    0.000 features.py:78(intersects)
+     1000    0.003    0.000    0.019    0.000 __init__.py:299(loads)

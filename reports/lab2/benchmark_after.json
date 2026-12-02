@@ -1,0 +1,63 @@
+{
+  "phase": "after",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "seed": 20261202,
+  "repeats_per_metric": 3,
+  "workload": "read, validate, tokenize, AST, retain index; no all-pairs comparison",
+  "profile_size": 1000,
+  "rows": [
+    {
+      "size": 100,
+      "wall_time_s": [
+        0.030895105000126932,
+        0.031027284999936455,
+        0.03399879099993086
+      ],
+      "wall_time_median_s": 0.031027284999936455,
+      "peak_python_bytes": [
+        1246869,
+        1245235,
+        1245574
+      ],
+      "peak_python_median_bytes": 1245574,
+      "feature_checksum": "182e9ac4b8a570eacc2505b5b79a185bb0b27ff8e29e55d81ded6ffbf8fa3b10",
+      "input_sha256": "f61989c992d66c40555e64ae0b7e519068b7b51882b6f5fc71ec2f4d0784c2c2"
+    },
+    {
+      "size": 1000,
+      "wall_time_s": [
+        0.3221405329998106,
+        0.3104913320000833,
+        0.3097767550000299
+      ],
+      "wall_time_median_s": 0.3104913320000833,
+      "peak_python_bytes": [
+        11614240,
+        11614751,
+        11614853
+      ],
+      "peak_python_median_bytes": 11614751,
+      "feature_checksum": "79d8175a0ad8a7c61a9aa73c722d980d6497f54b3c93a7e137bae4be67eb4f96",
+      "input_sha256": "02f0cbd5b3495013b4fda1f5e9f752d95e88a7dc1b759aaa8069d724b99b5b8d"
+    },
+    {
+      "size": 5000,
+      "wall_time_s": [
+        1.7914143689999946,
+        1.6820288849999088,
+        1.6690523429999757
+      ],
+      "wall_time_median_s": 1.6820288849999088,
+      "peak_python_bytes": [
+        57251455,
+        57251636,
+        57251356
+      ],
+      "peak_python_median_bytes": 57251455,
+      "feature_checksum": "26f60c1713fce572b2a2579468ad7557f828bbcbf618b2d421dbed8e0e28ab67",
+      "input_sha256": "516bf08022dc9770c9850bf75cc477fe80609dbfde0295d96d0c817167893d44"
+    }
+  ]
+}
