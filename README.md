@@ -200,3 +200,46 @@ python -m unittest discover -s tests -v
 Для полного двустороннего evidence используйте прежнюю команду `compare`. `analyze` без `--db` сохраняет поведение ЛР 1, `run-batch` запускает ограниченный исполнитель без SQLite. `cancel` из другого терминала снимает pending или запрашивает отмену running; окончательный статус виден через `status`. `resume` запускает pending и создаёт новые попытки для прерванных заданий после истечения аренды (по умолчанию 5 с с последнего её продления). Активную попытку с действующей арендой он не трогает.
 
 Отчёт, ограничения и сценарий защиты: [reports/lab3.md](reports/lab3.md). Замеры и вывод проверок: [reports/lab3/](reports/lab3/). Теги: `lab-3-stage-a` и `lab-3`.
+
+---
+
+# Лабораторная работа 4: надёжность и релиз
+
+**Python Core, основной и углублённый уровни. Релиз системы `release-1.0`, версия Python-пакета `1.3.0`.** Из ZIP распакуйте весь проект. В Python 3.12+ установите поставляемые wheels в новое окружение:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install --no-index --find-links dist mai-lab-school mai-declaration-plugin mai-reliability-plugin
+python -m unittest discover -s tests -v
+python scripts/defense_lab4.py
+```
+
+В PowerShell вместо `source` используйте `.\.venv\Scripts\Activate.ps1` или запускайте `.\.venv\Scripts\python.exe` напрямую. При работе из Git без готовых wheels установите `python -m pip install .`, затем `python -m pip install ./examples/declaration_plugin ./examples/reliability_plugin`. Runtime-зависимости из сети не нужны.
+
+## Надёжная обработка и диагностика
+
+```bash
+python -m lab_school submit data/submissions.jsonl --db lab4.sqlite
+python -m lab_school reliable-run --db lab4.sqlite --run-key declaration --assignments data/assignments.json --submission-id sub-003 --analyzer declaration --plugins --config configs/lab4-retries.toml
+python -m lab_school reliable-resume --db lab4.sqlite --run-key declaration
+python -m lab_school diagnostics --db lab4.sqlite --run-key declaration
+```
+
+Один `--run-key` соответствует неизменному плану и политике повтора. `--submission-id` можно повторять. После сбоя используйте `reliable-resume`: сохранённые результаты переиспользуются, просроченные попытки уходят в историю, временные отказы повторяются в рамках `max_attempts`. Неизвестные ошибки и неверный код не повторяются, тайм-аут по умолчанию тоже. Диагностика возвращает статусы и машиночитаемые события без текста сдачи и сообщений исключений. Команды ЛР 1–3 остались доступны.
+
+## Ручное решение и резервная копия
+
+Подставьте `REPORT_ID` из `jobs[].report_id`. Решение вводит преподаватель; анализатор оставляет историю решений пустой.
+
+```bash
+python -m lab_school decide --db lab4.sqlite --report-id REPORT_ID --teacher-id demo-teacher --outcome needs_clarification --rationale "Внутренняя заметка" --feedback "Поясните использование подсказок."
+python -m lab_school decisions --db lab4.sqlite --report-id REPORT_ID
+python -m lab_school feedback --db lab4.sqlite --report-id REPORT_ID --student-id student-003
+python -m lab_school backup --db lab4.sqlite --output lab4-backup.sqlite
+python -m lab_school restore --backup lab4-backup.sqlite --db lab4-restored.sqlite
+```
+
+Допустимые решения: `no_issue`, `needs_clarification`, `policy_violation`. Для последнего требуется непустое обоснование. `feedback` выдаёт отчёт владельцу сдачи и только явно добавленные сообщения; внутренний rationale и ID преподавателя туда не попадают. Локальный CLI работает в доверенном учебном окружении и не аутентифицирует переданный `--student-id`. Backup и restore создают новый файл и отказываются перезаписывать существующий.
+
+[Plugin API](docs/plugin_api.md) · [Отчёт, схема данных и сценарий защиты](reports/lab4.md) · [Проверка релиза одногруппником](reports/lab4/peer_check.md). Теги: `lab-4-stage-a`, `lab-4`, `release-1.0`.

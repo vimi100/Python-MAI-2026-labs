@@ -13,6 +13,7 @@ from ..errors import SubmissionError
 from ..hashing import submission_hash
 from ..models import AnalysisReport, Submission
 from ..parsing import parse_submission
+from ..reliability.schema import RELIABILITY_SCHEMA, REVIEW_SCHEMA
 from .codec import dump_model, load_job, load_report
 from .repository import check_spec
 from .model import (
@@ -57,12 +58,21 @@ class SQLiteJobRepository:
     @staticmethod
     def _initialize(connection: sqlite3.Connection) -> None:
         version = connection.execute("PRAGMA user_version").fetchone()[0]
-        if version not in (0, 1):
+        if version not in (0, 1, 2, 3):
             raise ValueError(f"Версия схемы SQLite не поддерживается: {version}")
         if version == 0:
             for statement in SCHEMA:
                 connection.execute(statement)
-            connection.execute("PRAGMA user_version=1")
+        if version < 2:
+            for statement in RELIABILITY_SCHEMA:
+                connection.execute(statement)
+        if version < 3:
+            for statement in REVIEW_SCHEMA:
+                connection.execute(statement)
+            connection.executemany("INSERT INTO report_identity VALUES (?,?)",
+                                   ((load_report(raw).report_id, ident)
+                                    for ident, raw in connection.execute("SELECT job_id,payload FROM reports")))
+            connection.execute("PRAGMA user_version=3")
 
     def _execute(self, operation: Callable[[sqlite3.Connection], T], *, write: bool = False) -> T:
         for attempt in range(self.retries + 1):
@@ -185,6 +195,7 @@ class SQLiteJobRepository:
             result, output = complete(job, owner, status, report, submission, error_code, error_message)
             if output is not None:
                 connection.execute("INSERT INTO reports VALUES (?, ?)", (job_id, dump_model(output)))
+                connection.execute("INSERT INTO report_identity VALUES (?, ?)", (output.report_id, job_id))
             return self._put(connection, result)
 
         return self._execute(operation, write=True)

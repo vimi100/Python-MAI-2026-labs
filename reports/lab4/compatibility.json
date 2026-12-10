@@ -1,0 +1,9 @@
+{
+  "old_package": "1.2.0",
+  "current_package": "1.3.0",
+  "legacy_plugin": "1.0.0",
+  "schema_before": 1,
+  "schema_after": 3,
+  "historical_report_preserved": true,
+  "new_teacher_decision_after_migration": true
+}

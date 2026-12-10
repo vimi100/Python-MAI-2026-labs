@@ -114,8 +114,8 @@ def _run(args: argparse.Namespace, store: JobRepository, *, ephemeral: bool) -> 
     names = list(dict.fromkeys(names))
     if explicit_key is not None:
         validate_request(explicit_key, args.timeout)
-        if explicit_key.startswith(RECOVERY_KEY_PREFIX):
-            raise ConfigurationError("Префикс resume: зарезервирован для восстановления")
+        if explicit_key.startswith((RECOVERY_KEY_PREFIX, "pipe:")):
+            raise ConfigurationError("Префиксы resume: и pipe: зарезервированы")
         if len(ids) * len(names) != 1:
             raise ConfigurationError("--idempotency-key применяется ровно к одному заданию")
 

@@ -11,6 +11,7 @@ from time import monotonic, time
 from uuid import uuid4
 
 from ..models import AnalysisReport
+from ..reliability.policy import PermanentInputError, TemporaryDependencyError
 from .model import (
     AnalysisJob, AnalysisSpec, LostClaim, QueueFull, Terminal, TERMINAL, replay, validate_request,
 )
@@ -60,13 +61,17 @@ Runner = Callable[[AnalysisJob, Control], AnalysisReport]
 
 class JobExecutor:
     def __init__(self, repository: JobRepository, runner: Runner, *,
-                 concurrency_limit: int, queue_limit: int, lease_seconds: float = 5.0) -> None:
+                 concurrency_limit: int, queue_limit: int, lease_seconds: float = 5.0,
+                 after_compute: Callable[[AnalysisJob, AnalysisReport], None] | None = None,
+                 private_errors: bool = False) -> None:
         if concurrency_limit < 1 or queue_limit < 1:
             raise ValueError("Лимиты исполнения и очереди должны быть положительными")
         if not math.isfinite(lease_seconds) or lease_seconds <= 0:
             raise ValueError("Срок аренды должен быть конечным положительным числом")
         self.repository = repository
         self._runner = runner
+        self._after_compute = after_compute
+        self._private_errors = private_errors
         self._lease_seconds = lease_seconds
         self.queue_limit = queue_limit
         self._owner = str(uuid4())
@@ -196,16 +201,25 @@ class JobExecutor:
             control.check()
             report = self._runner(job, control)
             control.check()
+            if self._after_compute is not None:
+                self._after_compute(job, report)
             status = "succeeded"
         except (CancelledError, asyncio.CancelledError) as exc:
             # Граница синхронного задания: сигнал становится наблюдаемым terminal status.
-            status, error_code, error_message = "cancelled", "cancelled", str(exc)
+            status, error_code, error_message = "cancelled", "cancelled", (
+                "Задание отменено" if self._private_errors else str(exc))
         except TimeoutError as exc:
-            status, error_code, error_message = "timed_out", "timeout", str(exc)
+            status, error_code, error_message = "timed_out", "timeout", (
+                "Истёк срок выполнения" if self._private_errors else str(exc))
         except LostClaim:
             return
+        except TemporaryDependencyError:
+            status, error_code, error_message = "failed", "dependency_unavailable", "Временная недоступность зависимости"
+        except PermanentInputError:
+            status, error_code, error_message = "failed", "invalid_input", "Постоянная ошибка входа"
         except Exception as exc:
-            status, error_code, error_message = "failed", "analysis_error", str(exc)
+            message = "Необработанный отказ анализатора" if self._private_errors else str(exc)
+            status, error_code, error_message = "failed", "analysis_error", message
         try:
             self.repository.settle(job_id, self._owner, status,
                                    report=report if status == "succeeded" else None,
@@ -217,6 +231,7 @@ class JobExecutor:
                 raise
             try:
                 self.repository.settle(job_id, self._owner, "failed",
-                                       error_code="persistence_error", error_message=str(exc))
+                                       error_code="persistence_error",
+                                       error_message="Не удалось сохранить результат" if self._private_errors else str(exc))
             except LostClaim:
                 return

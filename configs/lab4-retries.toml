@@ -1,0 +1,7 @@
+[retries]
+max_attempts = 3
+base_seconds = 0.1
+max_seconds = 2.0
+jitter_ratio = 0.25
+seed = 20261210
+retry_timeouts = false

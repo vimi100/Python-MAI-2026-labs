@@ -1,0 +1,91 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repeats_per_point": 3,
+  "jobs_per_trial": 1,
+  "lease_seconds": 0.8,
+  "retry_seed": 20261210,
+  "measurements": {
+    "before-save": {
+      "trials": [
+        {
+          "crash_wall_seconds": 0.2739483119999022,
+          "recovery_wall_seconds": 0.9445299449998856,
+          "attempts": 2,
+          "retries": 1,
+          "canonical_reports": 1
+        },
+        {
+          "crash_wall_seconds": 0.2525041140002031,
+          "recovery_wall_seconds": 0.871037609999803,
+          "attempts": 2,
+          "retries": 1,
+          "canonical_reports": 1
+        },
+        {
+          "crash_wall_seconds": 0.270694941000329,
+          "recovery_wall_seconds": 0.8549950509996052,
+          "attempts": 2,
+          "retries": 1,
+          "canonical_reports": 1
+        }
+      ],
+      "crash_median_seconds": 0.270694941000329,
+      "recovery_median_seconds": 0.871037609999803
+    },
+    "after-worker-save": {
+      "trials": [
+        {
+          "crash_wall_seconds": 0.2676731970000219,
+          "recovery_wall_seconds": 0.11948908299973482,
+          "attempts": 1,
+          "retries": 0,
+          "canonical_reports": 1
+        },
+        {
+          "crash_wall_seconds": 0.2737613889999011,
+          "recovery_wall_seconds": 0.12022465000018201,
+          "attempts": 1,
+          "retries": 0,
+          "canonical_reports": 1
+        },
+        {
+          "crash_wall_seconds": 0.2743106819998502,
+          "recovery_wall_seconds": 0.11841242699983923,
+          "attempts": 1,
+          "retries": 0,
+          "canonical_reports": 1
+        }
+      ],
+      "crash_median_seconds": 0.2737613889999011,
+      "recovery_median_seconds": 0.11948908299973482
+    },
+    "before-ack": {
+      "trials": [
+        {
+          "crash_wall_seconds": 0.2703216009999778,
+          "recovery_wall_seconds": 0.10686402699957398,
+          "attempts": 1,
+          "retries": 0,
+          "canonical_reports": 1
+        },
+        {
+          "crash_wall_seconds": 0.2946411640000406,
+          "recovery_wall_seconds": 0.11523239899997861,
+          "attempts": 1,
+          "retries": 0,
+          "canonical_reports": 1
+        },
+        {
+          "crash_wall_seconds": 0.2763481930001035,
+          "recovery_wall_seconds": 0.14391963000025498,
+          "attempts": 1,
+          "retries": 0,
+          "canonical_reports": 1
+        }
+      ],
+      "crash_median_seconds": 0.2763481930001035,
+      "recovery_median_seconds": 0.11523239899997861
+    }
+  }
+}

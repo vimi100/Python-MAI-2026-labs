@@ -14,10 +14,11 @@ from .sources import JSONLSource
 from .similarity.cli import add_compare_command, run_compare
 from .jobs.cli import add_job_options, run_job_command
 from .jobs.model import JobConflict, JobNotFound
+from .reliability.cli import RELEASE_COMMANDS, add_release_commands, run_release_command
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="ЛР 1–3 — приём и анализ сдач")
+    parser = argparse.ArgumentParser(description="ЛР 1–4 — приём и анализ сдач")
     commands = parser.add_subparsers(dest="command", required=True)
     imp = commands.add_parser("import", help="Импорт JSONL в общий in-memory репозиторий")
     imp.add_argument("paths", nargs="+", type=Path)
@@ -28,8 +29,11 @@ def main(argv: list[str] | None = None) -> int:
     ana.add_argument("--plugins", action="store_true", help="Подключить установленные доверенные entry points")
     add_compare_command(commands)
     add_job_options(commands, ana)
+    add_release_commands(commands)
     args = parser.parse_args(argv)
     try:
+        if args.command in RELEASE_COMMANDS:
+            return run_release_command(args)
         if args.command in {"run-batch", "submit", "status", "report", "cancel", "resume"}:
             return run_job_command(args)
         if args.command == "analyze" and args.db is not None:

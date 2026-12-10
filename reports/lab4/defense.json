@@ -1,0 +1,167 @@
+{
+  "imported": 12,
+  "submitted_ai_declaration": {
+    "used": true,
+    "tool": "учебный помощник",
+    "purpose": "обсуждение решения",
+    "verified_by_student": true
+  },
+  "before_manual_review": {
+    "decisions": []
+  },
+  "manual_history": {
+    "decisions": [
+      {
+        "decision_id": "1c24d31b-68fc-4d52-850e-042142b6edb2",
+        "report_id": "746116a3-e43b-4c77-9131-7c647c43d4b9",
+        "teacher_id": "demo-teacher-a",
+        "outcome": "needs_clarification",
+        "rationale": "Внутренняя запись учебного сценария",
+        "created_at": "2026-12-10T16:06:47.933489+00:00",
+        "feedback": "Уточните, как проверили подсказки."
+      },
+      {
+        "decision_id": "63235804-2db4-4e1a-abf2-a9561d9d5025",
+        "report_id": "746116a3-e43b-4c77-9131-7c647c43d4b9",
+        "teacher_id": "demo-teacher-b",
+        "outcome": "no_issue",
+        "rationale": "Учебное решение после пояснения",
+        "created_at": "2026-12-10T16:06:48.040756+00:00",
+        "feedback": "Декларация принята."
+      }
+    ]
+  },
+  "restored_student_view": {
+    "report": {
+      "report_id": "746116a3-e43b-4c77-9131-7c647c43d4b9",
+      "submission_id": "sub-003",
+      "submission_hash": "ec9f909a199691e2d2ac5d10600cfcbf04474c2393e959103a9902ca6a7659da",
+      "analyzer_id": "declaration",
+      "analyzer_version": "1.0.0",
+      "config_hash": "b432a98b6b8eb6f617fed434680684c0a865a6ed9beae6bceb63b23ce9e48894",
+      "findings": [
+        {
+          "kind": "rubric_feedback",
+          "score": null,
+          "evidence": [],
+          "explanation": "Декларация ИИ заполнена."
+        }
+      ],
+      "created_at": "2026-12-10T16:06:47.695916+00:00",
+      "review_required": false
+    },
+    "feedback": [
+      {
+        "outcome": "needs_clarification",
+        "message": "Уточните, как проверили подсказки.",
+        "created_at": "2026-12-10T16:06:47.933489+00:00"
+      },
+      {
+        "outcome": "no_issue",
+        "message": "Декларация принята.",
+        "created_at": "2026-12-10T16:06:48.040756+00:00"
+      }
+    ]
+  },
+  "faulty_plugin": {
+    "correlation_id": "a33e182f-9ef0-46b8-88d5-5074cc71d9ad",
+    "created_at": "2026-12-10T16:06:48.650889+00:00",
+    "counts": {
+      "pending": 0,
+      "running": 0,
+      "succeeded": 2,
+      "failed": 1,
+      "cancelled": 0,
+      "timed_out": 0
+    },
+    "attempts": 5,
+    "retries": 2,
+    "processing_ms": 606.444,
+    "jobs": [
+      {
+        "job_id": "35a78848-62eb-46a6-bf07-a5c1e98e7c8a",
+        "status": "succeeded",
+        "report_id": "4572ebbd-1f21-43e0-9fa3-17fd1fc85fca"
+      },
+      {
+        "job_id": "cc022bdb-a37a-424f-8637-de84ae170138",
+        "status": "failed",
+        "report_id": null
+      },
+      {
+        "job_id": "4e8529be-9bd3-456d-883c-33b96579ecb8",
+        "status": "succeeded",
+        "report_id": "0ff57607-c42d-4cb3-8aea-296c7d465c3a"
+      }
+    ],
+    "events": [
+      {
+        "correlation_id": "a33e182f-9ef0-46b8-88d5-5074cc71d9ad",
+        "job_id": "35a78848-62eb-46a6-bf07-a5c1e98e7c8a",
+        "attempt_no": 1,
+        "status": "succeeded",
+        "duration_ms": 130.157,
+        "error_code": null,
+        "analyzer_version": "1.0.0",
+        "category": null,
+        "retry_delay_ms": null
+      },
+      {
+        "correlation_id": "a33e182f-9ef0-46b8-88d5-5074cc71d9ad",
+        "job_id": "cc022bdb-a37a-424f-8637-de84ae170138",
+        "attempt_no": 1,
+        "status": "failed",
+        "duration_ms": 134.311,
+        "error_code": "dependency_unavailable",
+        "analyzer_version": "1.0.0",
+        "category": "transient",
+        "retry_delay_ms": 115.95173780462686
+      },
+      {
+        "correlation_id": "a33e182f-9ef0-46b8-88d5-5074cc71d9ad",
+        "job_id": "cc022bdb-a37a-424f-8637-de84ae170138",
+        "attempt_no": 2,
+        "status": "failed",
+        "duration_ms": 108.524,
+        "error_code": "dependency_unavailable",
+        "analyzer_version": "1.0.0",
+        "category": "transient",
+        "retry_delay_ms": 213.37496282606665
+      },
+      {
+        "correlation_id": "a33e182f-9ef0-46b8-88d5-5074cc71d9ad",
+        "job_id": "cc022bdb-a37a-424f-8637-de84ae170138",
+        "attempt_no": 3,
+        "status": "failed",
+        "duration_ms": 108.761,
+        "error_code": "dependency_unavailable",
+        "analyzer_version": "1.0.0",
+        "category": "transient",
+        "retry_delay_ms": null
+      },
+      {
+        "correlation_id": "a33e182f-9ef0-46b8-88d5-5074cc71d9ad",
+        "job_id": "4e8529be-9bd3-456d-883c-33b96579ecb8",
+        "attempt_no": 1,
+        "status": "succeeded",
+        "duration_ms": 124.691,
+        "error_code": null,
+        "analyzer_version": "1.0.0",
+        "category": null,
+        "retry_delay_ms": null
+      }
+    ]
+  },
+  "template_change": [
+    {
+      "assignments": "assignments_without_lab2_template.json",
+      "score": 0.7142857142857143,
+      "config_hash": "3a894a9fb10d55bc7d4c7e81996f00ccf2ebf342c05f3954f1747a25fc44ccca"
+    },
+    {
+      "assignments": "assignments.json",
+      "score": null,
+      "config_hash": "b0c6dbdb39780388e11df502e6cdf4fdf3772d0aa7cb423bc50450c7ff6b9326"
+    }
+  ]
+}

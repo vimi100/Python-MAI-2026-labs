@@ -1,0 +1,10 @@
+Python 3.12.16; Linux x86_64.
+Fresh virtual environment, system site-packages disabled.
+Installed mai-lab-school 1.3.0, mai-declaration-plugin 1.0.0 and
+mai-reliability-plugin 1.0.0 from local wheels with --no-index.
+PYTHONPATH unset; tests launched from outside the source tree: 69 passed, 0 skipped.
+pip check: No broken requirements found.
+Installed defense and benchmark scripts invoked from outside the source tree.
+Installed Lab 3 CLI 1.2.0 created the genuine v1 migration fixture.
+The same declaration plugin wheel worked with package versions 1.2.0 and 1.3.0.
+Independent human execution is pending; see peer_check.md.
