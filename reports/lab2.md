@@ -85,7 +85,3 @@ PYTHONPATH=../mai-stage-a/src python scripts/benchmark_lab2.py --phase before --
 PYTHONPATH=src python scripts/benchmark_lab2.py --phase after --out /tmp/mai-lab2
 git worktree remove ../mai-stage-a
 ```
-
-На защите запустите `python scripts/evaluate_lab2.py` и откройте `allowed_template` в `diagnostics.json`. Конфигурация `assignments_without_lab2_template.json` ещё не содержит новой прелюдии для задания `lab2-squares`; `assignments.json` содержит её. Совпадение блока консервативное (строки и отступы буквальны, окончания строк приводятся к LF). Отчёты показывают версию `similarity-report-1`, версию метода, новый хеш шаблона и новый `config_hash` с учётом метода, порога и лимита evidence. Хеш сдачи остаётся прежним. Изменение формата отчёта потребовало бы смены версии; одна правка конфигурации — нет.
-
-Материалы: условие «ЛР 2. Сходство и оценка» и приложенная лекция `notebook.ipynb`. Варианты Backend, ML и LLM не входят в выбранную траекторию. Оценочные метки не служат системой санкций и не используются для детекции ИИ.
