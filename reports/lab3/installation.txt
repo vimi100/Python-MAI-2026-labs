@@ -1,0 +1,6 @@
+Python 3.12.16; fresh venv without system site-packages.
+Package 1.2.0 and Lab 1 plugin 1.0.0 installed from local wheels (--no-index).
+Tests invoked from outside source tree with PYTHONPATH unset: 59 passed, no skips.
+Installed CLI: three run-batch invocations, 12/12 succeeded each, workers=3, queue_limit=2.
+Installed defense: cross-process cancel, successful new attempt, report reopen, idempotent replay.
+pip check: no broken requirements.

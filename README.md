@@ -168,3 +168,35 @@ Token-метод сравнивает по Jaccard множества 3-грам
 Для защиты откройте `reports/lab2/diagnostics.json`, случай `allowed_template`: один и тот же анализ с двумя конфигурациями задания. После регистрации шаблона меняются `template_hash` и `config_hash`; версия формата отчёта остаётся `similarity-report-1`. Для короткой пары token-score с 0,714 становится неопределённым: общие признаки целиком происходили из разрешённой прелюдии. `scripts/evaluate_lab2.py` воспроизводит оба отчёта и фиксированные метрики.
 
 Отчёт, ограничения, пример защиты и команды замеров до/после — [reports/lab2.md](reports/lab2.md). Результаты экспериментов, профили и тесты — в [reports/lab2/](reports/lab2/). Этап А отмечен тегом `lab-2-stage-a`, итог — `lab-2`.
+
+---
+
+# Лабораторная работа 3: конкурентная обработка и состояние
+
+**Python Core, основной и углублённый уровни.** Установите пакет командой `python -m pip install .`. Для тестов внешнего плагина ЛР 1 также установите `python -m pip install ./examples/declaration_plugin`. Дополнительных runtime-зависимостей нет.
+
+```bash
+python -m lab_school submit data/submissions.jsonl --db lab3.sqlite
+python -m lab_school analyze --db lab3.sqlite --assignments data/assignments.json --submission-id sub-001 --analyzer length --idempotency-key length-1
+python -m lab_school status --db lab3.sqlite
+python -m lab_school report JOB_ID --db lab3.sqlite
+python -m lab_school cancel JOB_ID --db lab3.sqlite
+python -m lab_school resume --db lab3.sqlite
+```
+
+Подставьте идентификатор из `jobs[].job_id` вместо `JOB_ID`. `status JOB_ID` показывает одно задание, без ID — историю. SQLite сохраняет исходные сдачи, задания и отчёты: к ним можно обратиться из нового процесса. При повторе `length-1` с той же нагрузкой возвращается прежний job; попытка использовать ключ для другой нагрузки выдаёт `conflict`. После ошибки укажите **новый ключ**, чтобы запустить новую попытку. Без явного ключа CLI выводит детерминированный ключ из нагрузки. `--idempotency-key` применяется к одному заданию.
+
+Для исполнения пакета можно повторить `--submission-id` и `--analyzer` или передать JSONL прямо в `analyze --db …`. По умолчанию до 3 анализаторов работают одновременно; в очереди до 8 ожидающих заданий на исполнитель. Настройки: `--workers`, `--queue-limit`, `--timeout` (секунды с начала выполнения, по умолчанию 10). Пакетный CLI ждёт появления места, а API `JobExecutor.submit` возвращает `QueueFull` при переполнении. Ошибка одного job не останавливает остальные.
+
+Сохранить результат сходства ЛР 2 можно анализатором `similarity-token` или `similarity-ast`:
+
+```bash
+python -m lab_school analyze --db lab3.sqlite --assignments data/assignments.json --submission-id sub-001 --analyzer similarity-token --against sub-002
+python scripts/defense_lab3.py
+python scripts/benchmark_lab3.py
+python -m unittest discover -s tests -v
+```
+
+Для полного двустороннего evidence используйте прежнюю команду `compare`. `analyze` без `--db` сохраняет поведение ЛР 1, `run-batch` запускает ограниченный исполнитель без SQLite. `cancel` из другого терминала снимает pending или запрашивает отмену running; окончательный статус виден через `status`. `resume` запускает pending и создаёт новые попытки для прерванных заданий после истечения аренды (по умолчанию 5 с с последнего её продления). Активную попытку с действующей арендой он не трогает.
+
+Отчёт, ограничения и сценарий защиты: [reports/lab3.md](reports/lab3.md). Замеры и вывод проверок: [reports/lab3/](reports/lab3/). Теги: `lab-3-stage-a` и `lab-3`.

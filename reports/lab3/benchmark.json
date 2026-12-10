@@ -1,0 +1,113 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "logical_cpu_count": 9,
+  "affinity_cpu_count": 9,
+  "workers": 3,
+  "jobs": 20,
+  "repeats": 3,
+  "seed": null,
+  "io_seconds_per_job": 0.035,
+  "cpu_comparisons_per_job": 150,
+  "scope": "fixed synthetic loads; includes pool lifecycle; excludes SQLite and CLI orchestration",
+  "runs": {
+    "io": {
+      "output_sha256": "fee8265a088d5a83dc625b8b1ce1458ba2b870667034a264b09b75d44ea3a2b0",
+      "modes": {
+        "sequential": {
+          "trials": [
+            {
+              "wall_seconds": 0.7024400969999078,
+              "throughput_per_second": 28.472178745802182,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 0.7026095979999809,
+              "throughput_per_second": 28.465309977163937,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 0.7024774369999705,
+              "throughput_per_second": 28.470665314764894,
+              "errors": 0
+            }
+          ],
+          "median_wall_seconds": 0.7024774369999705,
+          "median_throughput_per_second": 28.470665314764894,
+          "errors_total": 0
+        },
+        "threads": {
+          "trials": [
+            {
+              "wall_seconds": 0.24689502100000027,
+              "throughput_per_second": 81.00608881861565,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 0.24874168899987126,
+              "throughput_per_second": 80.40469645605064,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 0.24839209800006756,
+              "throughput_per_second": 80.51785930804675,
+              "errors": 0
+            }
+          ],
+          "median_wall_seconds": 0.24839209800006756,
+          "median_throughput_per_second": 80.51785930804675,
+          "errors_total": 0
+        }
+      }
+    },
+    "cpu": {
+      "output_sha256": "147910a2ab1536b22327c08fd442f2b832c453df28258c9398707337f8969edd",
+      "modes": {
+        "sequential": {
+          "trials": [
+            {
+              "wall_seconds": 1.2940785860000688,
+              "throughput_per_second": 15.455011941600073,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 1.290740051000057,
+              "throughput_per_second": 15.494986759343316,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 1.2885197880000305,
+              "throughput_per_second": 15.521686346038114,
+              "errors": 0
+            }
+          ],
+          "median_wall_seconds": 1.290740051000057,
+          "median_throughput_per_second": 15.494986759343316,
+          "errors_total": 0
+        },
+        "processes": {
+          "trials": [
+            {
+              "wall_seconds": 0.6579202699999769,
+              "throughput_per_second": 30.398820209629204,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 0.6458220940000956,
+              "throughput_per_second": 30.96828087147641,
+              "errors": 0
+            },
+            {
+              "wall_seconds": 0.5883718150000732,
+              "throughput_per_second": 33.99211092393593,
+              "errors": 0
+            }
+          ],
+          "median_wall_seconds": 0.6458220940000956,
+          "median_throughput_per_second": 30.96828087147641,
+          "errors_total": 0
+        }
+      }
+    }
+  }
+}
